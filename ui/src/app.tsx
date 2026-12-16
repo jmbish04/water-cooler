@@ -26,7 +26,7 @@ export default function App() {
         <Container size="xl" h="100%">
           <Group h="100%" justify="space-between">
             <Group>
-              <IconSparkles size={32} stroke={1.5} color="var(--mantine-color-blue-6)" />
+              <img src="/logo.svg" alt="" width={32} height={32} />
               <div>
                 <Title order={3}>AI-Curated Discovery Hub</Title>
                 <Text size="xs" c="dimmed">
